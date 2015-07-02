@@ -14,7 +14,7 @@
 
 ## Linear algebra
 
-* scijs/ndarray-blas-level-1
+* scijs/ndarray-blas-level1
 * scijs/ndarray-blas-level2
 * scijs/ndarray-solve
 * scijs/ndarray-blas-dger
