@@ -16,7 +16,7 @@
 
 * scijs/ndarray-blas-level1
 * scijs/ndarray-blas-level2
-* scijs/ndarray-solve
+* scijs/ndarray-linear-solve
 * scijs/ndarray-blas-dger
 * scijs/ndarray-householder-qr
 * scijs/ndarray-householder-qr-complex
