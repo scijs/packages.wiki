@@ -22,7 +22,6 @@
 * scijs/ndarray-householder-qr-complex
 * scijs/ndarray-gram-schmidt-qr
 * scijs/ndarray-gram-schmidt-qr-complex
-* scijs/ndarray-hessenberg-decomp
 * scijs/ndarray-blas-gemm-complex
 * scijs/ndarray-blas-trsv-complex
 * scijs/ndarray-blas-trsv
