@@ -126,6 +126,7 @@
 
 * scijs/ndarray-show
 * scijs/ndarray-imshow
+* scijs/ndarray-canvas
 
 ## Test data
 
