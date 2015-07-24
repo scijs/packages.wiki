@@ -77,6 +77,9 @@
 
 ## Calculus
 
+* scijs/ode-euler
+* scijs/ode-midpoint
+* scijs/ode-rk4
 * scijs/deriv
 * scijs/ndarray-prefix-sum
 * scijs/gauss-quadrature
