@@ -11,6 +11,7 @@
 * scijs/ndarray-proxy
 * scijs/ndarray-pack
 * scijs/ndarray-bit
+* scijs/ndarray-band
 * scijs/isndarray
 
 ## Linear algebra
