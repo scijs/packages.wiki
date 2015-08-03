@@ -81,6 +81,9 @@
 * scijs/ode-euler
 * scijs/ode-midpoint
 * scijs/ode-rk4
+* scijs/integrate-simpson
+* scijs/integrate-adaptive-simpson
+* scijs/richardson-extrapolation
 * scijs/deriv
 * scijs/ndarray-prefix-sum
 * scijs/gauss-quadrature
