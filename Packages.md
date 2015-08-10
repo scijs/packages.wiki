@@ -81,6 +81,7 @@
 * scijs/ode-euler
 * scijs/ode-midpoint
 * scijs/ode-rk4
+* scijs/ode45-cash-karp
 * scijs/integrate-simpson
 * scijs/integrate-adaptive-simpson
 * scijs/richardson-extrapolation
