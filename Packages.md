@@ -19,6 +19,7 @@
 * scijs/ndarray-tile
 * scijs/ndarray-squeeze
 * scijs/ndarray-unsqueeze
+* scijs/ndarray-linspace
 * scijs/isndarray
 
 ## Linear algebra
