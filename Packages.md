@@ -1,3 +1,7 @@
+## docs
+
+* scijs/scijs-ndarray-for-matlab-users
+
 ## ndarrays
 
 * scijs/ndarray
@@ -12,6 +16,9 @@
 * scijs/ndarray-pack
 * scijs/ndarray-bit
 * scijs/ndarray-band
+* scijs/ndarray-tile
+* scijs/ndarray-squeeze
+* scijs/ndarray-unsqueeze
 * scijs/isndarray
 
 ## Linear algebra
