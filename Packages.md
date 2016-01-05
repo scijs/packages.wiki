@@ -20,6 +20,7 @@
 * scijs/ndarray-squeeze
 * scijs/ndarray-unsqueeze
 * scijs/ndarray-linspace
+* scijs/ndarray-concat-rows
 * scijs/isndarray
 
 ## Linear algebra
