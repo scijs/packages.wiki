@@ -1,4 +1,4 @@
-## Documentation
+## Guides
 
 * scijs/scijs-ndarray-for-matlab-users
 
