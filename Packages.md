@@ -57,7 +57,6 @@
 * scijs/ndarray-matrix-vector-multiply
 * scijs/ndarray-tests
 * scijs/calculate-givens-rotation
-* scijs/ndarray-hessenberg-decomp
 * scijs/ndarray-function-basis
 
 
