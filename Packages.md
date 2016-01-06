@@ -1,6 +1,7 @@
 ## Guides
 
 * scijs/scijs-ndarray-for-matlab-users
+* scijs/contributing
 
 ## ndarrays
 
@@ -21,7 +22,10 @@
 * scijs/ndarray-unsqueeze
 * scijs/ndarray-linspace
 * scijs/ndarray-concat-rows
+* scijs/ndarray-string
+* scijs/ndarray-hash
 * scijs/isndarray
+* scijs/ndarray-stencil
 
 ## Linear algebra
 
@@ -50,6 +54,12 @@
 * scijs/ndarray-crout-decomposition
 * scijs/ndarray-distance
 * scijs/ndgemm
+* scijs/ndarray-matrix-vector-multiply
+* scijs/ndarray-tests
+* scijs/calculate-givens-rotation
+* scijs/ndarray-hessenberg-decomp
+* scijs/ndarray-function-basis
+
 
 ## Sorting and searching
 
@@ -65,6 +75,7 @@
 * scijs/pyramids
 * scijs/ndarray-convolve
 * scijs/ndarray-gaussian-filter
+* scijs/ndarray-resample
 * scijs/phase-align
 
 ## Images and voxels
@@ -84,6 +95,9 @@
 * scijs/ndarray-linear-interpolate
 * scijs/nrrd-js
 * scijs/ndarray-to-binvox
+* scijs/color-space
+* scijs/color-measure
+* scijs/color-manipulate
 
 ## Calculus
 
@@ -139,6 +153,15 @@
 * scijs/almost-equal
 * scijs/nextafter
 * scijs/signum
+* scijs/nifti-js
+* scijs/iota-array
+* scijs/dup
+
+## GSL
+* scijs/gsl-complex
+* scijs/gsl-const
+* scijs/gsl-cdf
+* scijs/gsl-sf
 
 ## Debugging
 
