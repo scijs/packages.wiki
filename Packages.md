@@ -157,7 +157,6 @@
 * scijs/dup
 
 ## GSL
-* scijs/gsl-complex
 * scijs/gsl-const
 * scijs/gsl-cdf
 * scijs/gsl-sf
