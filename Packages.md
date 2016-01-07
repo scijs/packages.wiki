@@ -59,6 +59,7 @@
 * scijs/ndarray-tests
 * scijs/calculate-givens-rotation
 * scijs/ndarray-function-basis
+* scijs/solve-tridiagonal
 
 
 ## Sorting and searching
