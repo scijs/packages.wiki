@@ -53,7 +53,7 @@
 * scijs/ndarray-diagonal
 * scijs/ndarray-crout-decomposition
 * scijs/ndarray-distance
-* scijs/ndgemm
+* scijs/ndarray-gemm
 * scijs/ndarray-matrix-vector-multiply
 * scijs/ndarray-tests
 * scijs/calculate-givens-rotation
