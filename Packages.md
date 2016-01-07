@@ -22,6 +22,7 @@
 * scijs/ndarray-unsqueeze
 * scijs/ndarray-linspace
 * scijs/ndarray-concat-rows
+* scijs/ndarray-concat-cols
 * scijs/ndarray-string
 * scijs/ndarray-hash
 * scijs/isndarray
