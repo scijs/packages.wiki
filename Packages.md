@@ -60,6 +60,7 @@
 * scijs/calculate-givens-rotation
 * scijs/ndarray-function-basis
 * scijs/solve-tridiagonal
+* scijs/solve-periodic-tridiagonal
 
 
 ## Sorting and searching
