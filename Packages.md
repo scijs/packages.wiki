@@ -61,6 +61,7 @@
 * scijs/ndarray-function-basis
 * scijs/solve-tridiagonal
 * scijs/solve-periodic-tridiagonal
+* scijs/solve-banded
 
 
 ## Sorting and searching
