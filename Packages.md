@@ -159,6 +159,7 @@
 * scijs/nifti-js
 * scijs/iota-array
 * scijs/dup
+* scijs/arc-length
 
 ## GSL
 * scijs/gsl-const
