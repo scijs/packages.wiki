@@ -114,6 +114,7 @@
 * scijs/deriv
 * scijs/ndarray-prefix-sum
 * scijs/gauss-quadrature
+* scijs/arc-length
 * scijs/ndarray-gradient
 
 ## Polynomials
@@ -159,7 +160,6 @@
 * scijs/nifti-js
 * scijs/iota-array
 * scijs/dup
-* scijs/arc-length
 
 ## GSL
 * scijs/gsl-const
