@@ -112,9 +112,10 @@
 * scijs/integrate-adaptive-simpson
 * scijs/richardson-extrapolation
 * scijs/deriv
-* scijs/ndarray-prefix-sum
 * scijs/gauss-quadrature
 * scijs/arc-length
+* scijs/finite-difference-stencil
+* scijs/ndarray-prefix-sum
 * scijs/ndarray-gradient
 
 ## Polynomials
