@@ -62,6 +62,7 @@
 * scijs/solve-tridiagonal
 * scijs/solve-periodic-tridiagonal
 * scijs/solve-banded
+* scijs/ndarray-givens-qr
 
 
 ## Sorting and searching
@@ -80,6 +81,7 @@
 * scijs/ndarray-gaussian-filter
 * scijs/ndarray-resample
 * scijs/phase-align
+* scijs/fourier-transform
 
 ## Images and voxels
 
@@ -112,11 +114,15 @@
 * scijs/integrate-adaptive-simpson
 * scijs/richardson-extrapolation
 * scijs/deriv
+* scijs/complex-deriv-fornberg
 * scijs/gauss-quadrature
 * scijs/arc-length
 * scijs/finite-difference-stencil
 * scijs/ndarray-prefix-sum
 * scijs/ndarray-gradient
+* scijs/newton-raphson-method
+* scijs/modified-newton-raphson
+* scijs/minimize-golden-section-1d
 
 ## Polynomials
 
