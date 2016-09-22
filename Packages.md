@@ -154,6 +154,8 @@
 * scijs/ndarray-moments
 * scijs/gauss-random
 * scijs/sphere-random
+* foysavas/ndarray-stats
+* foysavas/ndarray-percentiles
 
 ## Miscellaneous functions
 
